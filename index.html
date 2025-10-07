@@ -1,0 +1,2846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Report - BizHealth.ai</title>
+    <style>
+        /* ═══════════════════════════════════════════════════════════════════
+           BIZHEALTH.AI EXECUTIVE REPORT - C-SUITE EXECUTIVE STYLING
+           Premium boardroom-grade CSS for executive decision makers
+           ═══════════════════════════════════════════════════════════════════ */
+
+        /* BizHealth.ai Color Palette */
+        :root {
+            --biz-navy: #212653;
+            --biz-green: #969423;
+            --biz-grey: #7C7C7C;
+            --biz-white: #FFFFFF;
+            --status-green: #27ae60;
+            --status-yellow: #f39c12;
+            --status-red: #e74c3c;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.8;
+            color: var(--biz-navy);
+            background: var(--biz-white);
+        }
+
+        /* Typography - Executive Grade */
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--biz-navy);
+            border-bottom: 5px solid var(--biz-green);
+            padding-bottom: 20px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: var(--biz-navy);
+            margin-top: 60px;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--biz-green);
+        }
+
+        h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--biz-navy);
+            margin-top: 35px;
+            margin-bottom: 20px;
+        }
+
+        h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--biz-navy);
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 18px;
+            color: var(--biz-navy);
+        }
+
+        /* Executive Report Container */
+        .executive-report {
+            background: var(--biz-white);
+        }
+
+        /* Table of Contents - Executive Navigation */
+        .toc {
+            background: linear-gradient(135deg, var(--biz-navy) 0%, #2e3a6b 100%);
+            color: var(--biz-white);
+            padding: 40px;
+            border-radius: 12px;
+            margin: 40px 0;
+        }
+
+        .toc h2 {
+            color: var(--biz-white);
+            border-bottom: 3px solid var(--biz-green);
+        }
+
+        .toc ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 25px;
+        }
+
+        .toc li {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .toc a {
+            color: var(--biz-white);
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s;
+        }
+
+        .toc a:hover {
+            color: var(--biz-green);
+            padding-left: 10px;
+        }
+
+        /* Executive Summary - High-Impact Hero Section */
+        .executive-summary {
+            background: linear-gradient(135deg, var(--biz-navy) 0%, #2e3a6b 100%);
+            color: var(--biz-white);
+            padding: 50px;
+            border-radius: 15px;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .overall-score {
+            text-align: center;
+            padding: 40px;
+            margin: 30px 0;
+            background: rgba(255,255,255,0.1);
+            border-radius: 12px;
+            border: 2px solid var(--biz-green);
+        }
+
+        .score-display {
+            font-size: 80px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .score-display.green { color: var(--status-green); }
+        .score-display.yellow { color: var(--status-yellow); }
+        .score-display.red { color: var(--status-red); }
+
+        .score-label {
+            font-size: 28px;
+            font-weight: 600;
+            margin: 15px 0;
+        }
+
+        .score-context {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* Category Heatmap */
+        .category-heatmap {
+            margin: 40px 0;
+            padding: 40px;
+            background: var(--biz-white);
+            border-radius: 12px;
+            border: 2px solid var(--biz-navy);
+        }
+
+        .heatmap-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .heatmap-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 25px;
+            background: var(--biz-white);
+            border-radius: 8px;
+            border-left: 5px solid var(--biz-navy);
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .heatmap-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .category-name {
+            font-weight: 600;
+            font-size: 16px;
+            color: var(--biz-navy);
+        }
+
+        .category-score {
+            font-size: 28px;
+            font-weight: 700;
+            padding: 8px 15px;
+            border-radius: 6px;
+        }
+
+        .category-score.high {
+            color: var(--status-green);
+            background: rgba(39, 174, 96, 0.1);
+        }
+
+        .category-score.medium {
+            color: var(--status-yellow);
+            background: rgba(243, 156, 18, 0.1);
+        }
+
+        .category-score.low {
+            color: var(--status-red);
+            background: rgba(231, 76, 60, 0.1);
+        }
+
+        /* Strengths & Risks - Executive Insight Cards */
+        .strengths-risks {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin: 40px 0;
+        }
+
+        .strengths-column, .risks-column {
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .strengths-column {
+            background: linear-gradient(135deg, rgba(39, 174, 96, 0.1) 0%, rgba(39, 174, 96, 0.05) 100%);
+            border-left: 6px solid var(--status-green);
+        }
+
+        .risks-column {
+            background: linear-gradient(135deg, rgba(231, 76, 60, 0.1) 0%, rgba(231, 76, 60, 0.05) 100%);
+            border-left: 6px solid var(--status-red);
+        }
+
+        .strength-list, .risk-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        .strength-item, .risk-item {
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+            font-size: 16px;
+        }
+
+        .strength-item:last-child, .risk-item:last-child {
+            border-bottom: none;
+        }
+
+        /* Recommendations - Action-Oriented Cards */
+        .recommendations {
+            margin: 40px 0;
+        }
+
+        .recommendation-card {
+            background: linear-gradient(135deg, var(--biz-green) 0%, #a8a742 100%);
+            color: var(--biz-white);
+            padding: 35px;
+            margin: 25px 0;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .recommendation-card h4 {
+            color: var(--biz-white);
+            margin-top: 0;
+        }
+
+        .roi-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+
+        /* Category Summaries - Concise Scorecards */
+        .category-summary {
+            margin: 40px 0;
+            padding: 35px;
+            background: var(--biz-white);
+            border-radius: 12px;
+            border: 2px solid var(--biz-navy);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .category-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 3px solid var(--biz-green);
+        }
+
+        .category-score-large {
+            font-size: 56px;
+            font-weight: 700;
+            padding: 15px 30px;
+            border-radius: 10px;
+            background: var(--biz-white);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .benchmark-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-left: 15px;
+        }
+
+        .benchmark-badge.above {
+            background: rgba(39, 174, 96, 0.15);
+            color: var(--status-green);
+        }
+
+        .benchmark-badge.below {
+            background: rgba(231, 76, 60, 0.15);
+            color: var(--status-red);
+        }
+
+        /* Risk Matrix & Opportunity Grid */
+        .risk-opportunity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .risk-card, .opportunity-card {
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .risk-card {
+            background: rgba(231, 76, 60, 0.05);
+            border-left-color: var(--status-red);
+        }
+
+        .opportunity-card {
+            background: rgba(39, 174, 96, 0.05);
+            border-left-color: var(--status-green);
+        }
+
+        .priority-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .priority-badge.high {
+            background: var(--status-red);
+            color: white;
+        }
+
+        .priority-badge.medium {
+            background: var(--status-yellow);
+            color: white;
+        }
+
+        .priority-badge.low {
+            background: var(--status-green);
+            color: white;
+        }
+
+        /* Action Plan - Executive Roadmap */
+        .action-plan {
+            background: linear-gradient(135deg, rgba(150, 148, 35, 0.1) 0%, rgba(150, 148, 35, 0.05) 100%);
+            padding: 40px;
+            border-radius: 12px;
+            border: 2px solid var(--biz-green);
+            margin: 40px 0;
+        }
+
+        .timeline {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .timeline-phase {
+            flex: 1;
+            padding: 25px;
+            background: var(--biz-white);
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--biz-green);
+        }
+
+        .timeline-phase h4 {
+            color: var(--biz-green);
+            margin-top: 0;
+        }
+
+        /* Cross-References - Professional Hyperlinks */
+        .cross-reference {
+            margin: 25px 0;
+            padding: 18px 25px;
+            background: linear-gradient(135deg, rgba(33, 38, 83, 0.05) 0%, rgba(33, 38, 83, 0.02) 100%);
+            border-left: 4px solid var(--biz-navy);
+            border-radius: 6px;
+        }
+
+        .comp-ref {
+            color: var(--biz-navy);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid var(--biz-green);
+            transition: all 0.3s;
+        }
+
+        .comp-ref:hover {
+            color: var(--biz-green);
+            border-bottom-color: var(--biz-navy);
+        }
+
+        /* Tables - Executive Data Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: var(--biz-white);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        thead {
+            background: var(--biz-navy);
+            color: var(--biz-white);
+        }
+
+        th {
+            padding: 18px;
+            text-align: left;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            padding: 18px;
+            border-bottom: 1px solid #e1e8ed;
+        }
+
+        tr:hover {
+            background: rgba(150, 148, 35, 0.05);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Footer & Disclaimers */
+        .report-footer {
+            margin-top: 80px;
+            padding: 30px;
+            background: rgba(33, 38, 83, 0.05);
+            border-left: 5px solid var(--biz-grey);
+            border-radius: 6px;
+            font-size: 15px;
+            color: var(--biz-grey);
+        }
+
+        /* Print Optimization */
+        @media print {
+            body {
+                max-width: 100%;
+                padding: 20px;
+            }
+
+            .category-summary, .risk-card, .opportunity-card {
+                page-break-inside: avoid;
+            }
+
+            h2 {
+                page-break-after: avoid;
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .strengths-risks {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline {
+                flex-direction: column;
+            }
+
+            .risk-opportunity-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>📊 BizHealth.ai Executive Report</h1>
+    <p style="color: var(--biz-grey); font-size: 16px; font-style: italic;">Stop Guessing, Start Growing</p>
+    <p style="color: var(--biz-grey); font-size: 14px;">Generated: October 06, 2025 at 23:09:50</p>
+    <p style="color: var(--biz-grey); font-size: 14px; font-weight: 600;">CONFIDENTIAL</p>
+
+    <div class="executive-report">
+  <!-- Header -->
+  <header class="report-header">
+    <div class="header-content">
+      <div class="logo-section">
+        <span class="logo">📊</span>
+        <div class="brand-info">
+          <h1>BizHealth.ai Executive Report</h1>
+          <p class="tagline">Stop Guessing, Start Growing</p>
+        </div>
+      </div>
+      <div class="report-info">
+        <h2>EWM Global Strategic Assessment</h2>
+        <p class="date">Generated: January 2025</p>
+        <p class="company-profile">$24M Fintech • 85 Employees • 24 Years • Deferred Compensation Administration</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Table of Contents -->
+  <section class="table-of-contents">
+    <h2>📋 Table of Contents</h2>
+    <div class="toc-grid">
+      <a href="#executive-summary" class="toc-item">
+        <span class="toc-icon">🎯</span>
+        <span class="toc-title">Executive Summary</span>
+        <span class="toc-page">Page 2-3</span>
+      </a>
+      <a href="#category-summaries" class="toc-item">
+        <span class="toc-icon">📊</span>
+        <span class="toc-title">Category Performance</span>
+        <span class="toc-page">Page 4-9</span>
+      </a>
+      <a href="#benchmarks" class="toc-item">
+        <span class="toc-icon">📈</span>
+        <span class="toc-title">Industry Benchmarks</span>
+        <span class="toc-page">Page 10</span>
+      </a>
+      <a href="#risks-opportunities" class="toc-item">
+        <span class="toc-icon">⚠️</span>
+        <span class="toc-title">Risks & Opportunities</span>
+        <span class="toc-page">Page 11-12</span>
+      </a>
+      <a href="#action-plan" class="toc-item">
+        <span class="toc-icon">🚀</span>
+        <span class="toc-title">90-Day Action Plan</span>
+        <span class="toc-page">Page 13</span>
+      </a>
+    </div>
+    <div class="comprehensive-link">
+      <a href="#comprehensive-report" class="comp-ref">📄 Access Full Comprehensive Report (172 pages)</a>
+    </div>
+  </section>
+
+  <!-- Executive Summary -->
+  <section id="executive-summary" class="section">
+    <div class="section-header">
+      <h2>🎯 Executive Summary</h2>
+      <p class="section-subtitle">Strategic Position & Path Forward</p>
+    </div>
+
+    <div class="overall-health-card">
+      <div class="health-score">
+        <div class="gauge-visual">
+          <!-- Visual: Circular gauge showing 67/100 -->
+          <div class="gauge-circle">
+            <div class="gauge-inner">
+              <span class="score-number">67</span>
+              <span class="score-total">/100</span>
+            </div>
+          </div>
+        </div>
+        <div class="score-interpretation">
+          <h3 class="score-category moderate">GOOD FOUNDATION</h3>
+          <p class="score-description">Strong operational capabilities with strategic execution gaps</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="key-highlights">
+      <h3>Strategic State</h3>
+      <ul class="highlight-list">
+        <li>🏆 <strong>Exceptional customer loyalty:</strong> 98% retention rate (top 5% of B2B fintech) with $1M average customer lifetime value</li>
+        <li>💪 <strong>World-class operations:</strong> IT Infrastructure (85/100), Technology Innovation (80/100), and 99.9%+ uptime demonstrating enterprise-grade reliability</li>
+        <li>📈 <strong>Solid growth momentum:</strong> 15% revenue growth achieved vs. 8-12% industry average, targeting ambitious 20% acceleration</li>
+        <li>⚠️ <strong>Execution infrastructure gaps:</strong> Leadership (44/100), Customer Experience (49/100), and Marketing (52/100) constrain growth potential</li>
+        <li>🎯 <strong>Clear path to 20% growth:</strong> $5-8M in identified opportunities across margin expansion, sales effectiveness, marketing scale-up, and operational leverage</li>
+      </ul>
+    </div>
+
+    <div class="strengths-risks-grid">
+      <div class="strengths-panel strength">
+        <h3>🚀 Top Competitive Advantages</h3>
+        <div class="advantage-item">
+          <h4>Technology Infrastructure Excellence (85/100)</h4>
+          <p>99.9%+ uptime with exceptional data management (5/5) and network effectiveness (5/5) creates enterprise-grade reliability that smaller competitors can't match</p>
+        </div>
+        <div class="advantage-item">
+          <h4>Customer Loyalty Machine (98% Retention)</h4>
+          <p>Elite retention rate generates $23.5M predictable revenue base with $1M average LTV and 18.5:1 LTV:CAC ratio—sustainable competitive moat</p>
+        </div>
+        <div class="advantage-item">
+          <h4>24-Year Domain Expertise</h4>
+          <p>Deep institutional knowledge in complex deferred compensation and carry administration creates barriers to entry and justifies premium pricing</p>
+        </div>
+      </div>
+
+      <div class="risks-panel weakness">
+        <h3>⚠️ Critical Risk Areas</h3>
+        <div class="risk-item">
+          <h4>Leadership Infrastructure Gap (44/100)</h4>
+          <p>Weak governance (2/5), no advisory board, poor decision-making effectiveness (2/5) create 3x higher strategic error probability</p>
+        </div>
+        <div class="risk-item">
+          <h4>Customer Experience Blind Spot (49/100)</h4>
+          <p>NPS of 4 (bottom quartile) with no feedback system threatens $6-10M in revenue through preventable churn and missed expansion</p>
+        </div>
+        <div class="risk-item">
+          <h4>Marketing Under-Investment (52/100)</h4>
+          <p>0.75% vs. 5-8% required creates $1M-1.5M annual shortfall, mathematically preventing 20% growth achievement</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="transformative-recommendations">
+      <h3>🎯 Transformative Recommendations (ROI: 12-43x)</h3>
+      
+      <div class="recommendation-card">
+        <div class="rec-header">
+          <h4>1. Establish Advisory Board + Financial Visibility (90 days)</h4>
+          <div class="rec-impact">ROI: 2.6x goal achievement improvement</div>
+        </div>
+        <p>Recruit 2-3 strategic advisors and implement actual monthly P&L tracking. Creates governance accountability and data foundation enabling $3-5M in improved resource allocation decisions.</p>
+        <a href="#comprehensive-leadership" class="comp-ref">See Comprehensive: Leadership Analysis, pages 89-112</a>
+      </div>
+
+      <div class="recommendation-card">
+        <div class="rec-header">
+          <h4>2. Customer Feedback Intelligence + Response Time Transformation (90 days)</h4>
+          <div class="rec-impact">ROI: 1,360-3,050%</div>
+        </div>
+        <p>Deploy NPS measurement and reduce response times from 24 hours to <4 hours. Unlocks $800K-1.8M in value through churn prevention and satisfaction improvement.</p>
+        <a href="#comprehensive-customer" class="comp-ref">See Comprehensive: Customer Experience, pages 60-88</a>
+      </div>
+
+      <div class="recommendation-card">
+        <div class="rec-header">
+          <h4>3. Gross Margin Expansion Initiative (6-12 months)</h4>
+          <div class="rec-impact">ROI: 40-170x</div>
+        </div>
+        <p>Improve margins from 32% to 42-50% through pricing optimization, delivery efficiency, and product mix. Unlocks $2.4-4.3M in annual gross profit improvement.</p>
+        <a href="#comprehensive-financials" class="comp-ref">See Comprehensive: Financial Analysis, pages 113-142</a>
+      </div>
+    </div>
+
+    <a href="#comprehensive-executive-summary" class="comp-ref detailed">📄 For complete strategic analysis, see Comprehensive Report: Executive Summary, pages 1-28</a>
+  </section>
+
+  <!-- Category Performance Grid -->
+  <section id="category-summaries" class="section">
+    <div class="section-header">
+      <h2>📊 Business Performance Categories</h2>
+      <p class="section-subtitle">Detailed assessment across 12 critical business dimensions</p>
+    </div>
+
+    <div class="category-grid">
+      <!-- Leadership & Governance -->
+      <div class="category-card weakness">
+        <div class="category-header">
+          <h3>👥 Leadership & Governance</h3>
+          <div class="score-badge score-red">44/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Board Oversight</span>
+            <span class="metric-value">2/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Decision-Making</span>
+            <span class="metric-value">2/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Advisory Board</span>
+            <span class="metric-value">None</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Critical Gap:</strong> After 24 years, operating without advisory board creates strategic blind spots and 3x higher error probability.</p>
+          <p><strong>Key Action:</strong> Establish advisory board with fintech expertise within 90 days to provide external accountability and strategic guidance.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value below">Bottom 20%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-leadership" class="comp-ref">See Comprehensive: Leadership Analysis, pages 89-112</a>
+      </div>
+
+      <!-- Customer Experience -->
+      <div class="category-card weakness">
+        <div class="category-header">
+          <h3>🤝 Customer Experience</h3>
+          <div class="score-badge score-red">49/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Net Promoter Score</span>
+            <span class="metric-value">4</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Response Time</span>
+            <span class="metric-value">24 hours</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Feedback System</span>
+            <span class="metric-value">None</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Critical Gap:</strong> NPS of 4 is bottom quartile for B2B fintech. Operating without feedback creates $6-10M blind spot in customer intelligence.</p>
+          <p><strong>Key Action:</strong> Deploy systematic NPS collection and reduce response times to <4 hours within 90 days.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value below">Bottom 25%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-customer" class="comp-ref">See Comprehensive: Customer Experience, pages 60-88</a>
+      </div>
+
+      <!-- Marketing -->
+      <div class="category-card weakness">
+        <div class="category-header">
+          <h3>📢 Marketing</h3>
+          <div class="score-badge score-orange">52/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Investment % Revenue</span>
+            <span class="metric-value">0.75%</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Active Channels</span>
+            <span class="metric-value">4</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">CAC Tracking</span>
+            <span class="metric-value">None</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Critical Gap:</strong> 0.75% marketing investment vs. 5-8% industry standard creates $1M-1.5M annual shortfall, preventing 20% growth achievement.</p>
+          <p><strong>Key Action:</strong> Phase marketing investment to 4-5% over 12 months with systematic ROI tracking.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value below">Bottom 15%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-marketing" class="comp-ref">See Comprehensive: Marketing Analysis, pages 31-59</a>
+      </div>
+
+      <!-- HR & Culture -->
+      <div class="category-card weakness">
+        <div class="category-header">
+          <h3>👨‍💼 Human Resources</h3>
+          <div class="score-badge score-orange">53/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Culture Health</span>
+            <span class="metric-value">2/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Turnover Rate</span>
+            <span class="metric-value">19.9%</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Engagement</span>
+            <span class="metric-value">3/5</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Critical Gap:</strong> Culture weakness (2/5) drives above-benchmark turnover (19.9% vs. 13-16%) costing $1.2-1.7M annually in replacement costs.</p>
+          <p><strong>Key Action:</strong> Launch culture revitalization program with monthly pulse surveys to reduce turnover by 15-20%.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value below">Bottom 30%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-hr" class="comp-ref">See Comprehensive: HR Analysis, pages 143-167</a>
+      </div>
+
+      <!-- Strategy -->
+      <div class="category-card opportunity">
+        <div class="category-header">
+          <h3>🎯 Strategy</h3>
+          <div class="score-badge score-orange">59/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Growth Barriers</span>
+            <span class="metric-value">None Identified</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Differentiation</span>
+            <span class="metric-value">3/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Plan Reviews</span>
+            <span class="metric-value">3/5</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Strategic Gap:</strong> No identified barriers to 20% growth target creates 60%+ execution failure risk. Unclear competitive differentiation vs. Computershare, GPx, HRSoft.</p>
+          <p><strong>Key Action:</strong> Conduct Pre-Mortem analysis and implement monthly strategic reviews with quarterly board oversight.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value at">Median</span>
+          </div>
+        </div>
+        <a href="#comprehensive-strategy" class="comp-ref">See Comprehensive: Strategy Analysis, pages 29-44</a>
+      </div>
+
+      <!-- Financials -->
+      <div class="category-card opportunity">
+        <div class="category-header">
+          <h3>💰 Financial Health</h3>
+          <div class="score-badge score-orange">62/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Gross Margin</span>
+            <span class="metric-value">32%</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Working Capital</span>
+            <span class="metric-value">$1.5M</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Profit Tracking</span>
+            <span class="metric-value">Estimates</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Major Gap:</strong> 32% gross margin is 18-33 points below fintech benchmark (50-65%), representing $2.4-4.3M annual opportunity.</p>
+          <p><strong>Key Action:</strong> Execute pricing optimization + delivery efficiency + product mix initiative targeting 42-50% margins.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value below">Below Median</span>
+          </div>
+        </div>
+        <a href="#comprehensive-financials" class="comp-ref">See Comprehensive: Financial Analysis, pages 113-142</a>
+      </div>
+
+      <!-- Sales -->
+      <div class="category-card opportunity">
+        <div class="category-header">
+          <h3>💼 Sales Performance</h3>
+          <div class="score-badge score-orange">67/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Sales Cycle</span>
+            <span class="metric-value">270 days</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Close Rate</span>
+            <span class="metric-value">10%</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">New Customer Revenue</span>
+            <span class="metric-value">$480K</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Efficiency Gap:</strong> 270-day cycle is 2.5x industry standard; 10% close rate is half the B2B benchmark. Reduces sales capacity by 60%.</p>
+          <p><strong>Key Action:</strong> Deploy MEDDIC qualification and buying process mapping to achieve 180-day cycles with 20% close rates.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value below">Bottom 40%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-sales" class="comp-ref">See Comprehensive: Sales Analysis, pages 45-59</a>
+      </div>
+
+      <!-- Risk Management -->
+      <div class="category-card opportunity">
+        <div class="category-header">
+          <h3>🛡️ Risk Management</h3>
+          <div class="score-badge score-orange">69/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Financial Resilience</span>
+            <span class="metric-value">2/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Cash Runway</span>
+            <span class="metric-value">4-6 months</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Risk Practices</span>
+            <span class="metric-value">4/5</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Liquidity Risk:</strong> 4-6 month cash runway creates 40% failure probability during economic shocks vs. <10% for financially resilient competitors.</p>
+          <p><strong>Key Action:</strong> Strengthen to 9-12 month runway through working capital optimization and credit facility establishment.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value at">Median</span>
+          </div>
+        </div>
+        <a href="#comprehensive-risk" class="comp-ref">See Comprehensive: Risk Management, pages 168-172</a>
+      </div>
+
+      <!-- Operations -->
+      <div class="category-card strength">
+        <div class="category-header">
+          <h3>⚙️ Operations</h3>
+          <div class="score-badge score-green">77/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Reliability</span>
+            <span class="metric-value">5/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Efficiency</span>
+            <span class="metric-value">3/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Documentation</span>
+            <span class="metric-value">4/5</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Core Strength:</strong> World-class reliability (5/5) with strong documentation provides stable foundation for scaling to $30M+ revenue.</p>
+          <p><strong>Opportunity:</strong> Improve efficiency from 3/5 to 4/5 through Lean methodology, unlocking 13-17 FTE equivalent capacity.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value above">Top 30%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-operations" class="comp-ref">See Comprehensive: Operations Analysis, pages 50-75</a>
+      </div>
+
+      <!-- Compliance -->
+      <div class="category-card strength">
+        <div class="category-header">
+          <h3>📋 Compliance</h3>
+          <div class="score-badge score-green">77/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Awareness</span>
+            <span class="metric-value">5/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Monitoring</span>
+            <span class="metric-value">3/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Investment</span>
+            <span class="metric-value">1.17%</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Cultural Strength:</strong> Outstanding awareness (5/5) and incident reporting provide strong foundation, but monitoring gaps and under-investment create exposure.</p>
+          <p><strong>Key Action:</strong> Increase compliance investment to 4% of revenue and implement quarterly monitoring to reach fintech standards.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value at">Median</span>
+          </div>
+        </div>
+        <a href="#comprehensive-compliance" class="comp-ref">See Comprehensive: Compliance Analysis, pages 155-172</a>
+      </div>
+
+      <!-- Technology & Innovation -->
+      <div class="category-card strength">
+        <div class="category-header">
+          <h3>💻 Technology</h3>
+          <div class="score-badge score-green">80/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Investment</span>
+            <span class="metric-value">10.4%</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Innovation Pipeline</span>
+            <span class="metric-value">70%</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Innovation Culture</span>
+            <span class="metric-value">4/5</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>Innovation Excellence:</strong> 70% innovation pipeline allocation and strong investment (10.4% of revenue) demonstrate technology commitment.</p>
+          <p><strong>Opportunity:</strong> Connect innovation more systematically to customer feedback to ensure development addresses real needs.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value above">Top 20%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-technology" class="comp-ref">See Comprehensive: Technology Analysis, pages 125-154</a>
+      </div>
+
+      <!-- IT Infrastructure -->
+      <div class="category-card strength">
+        <div class="category-header">
+          <h3>🖥️ IT Infrastructure</h3>
+          <div class="score-badge score-green">85/100</div>
+        </div>
+        <div class="category-metrics">
+          <div class="metric-item">
+            <span class="metric-label">Reliability</span>
+            <span class="metric-value">5/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Data Management</span>
+            <span class="metric-value">5/5</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Network Performance</span>
+            <span class="metric-value">5/5</span>
+          </div>
+        </div>
+        <div class="category-insights">
+          <p><strong>World-Class Foundation:</strong> 99.9%+ uptime and exceptional data management create enterprise-grade reliability competitive advantage.</p>
+          <p><strong>Opportunity:</strong> Achieve SOC 2 Type II certification to unlock enterprise client segment requiring security attestations.</p>
+        </div>
+        <div class="category-benchmark">
+          <div class="benchmark-comparison">
+            <span class="benchmark-label">vs. Industry</span>
+            <span class="benchmark-value above">Top 20%</span>
+          </div>
+        </div>
+        <a href="#comprehensive-it" class="comp-ref">See Comprehensive: IT Systems Analysis, pages 76-95</a>
+      </div>
+    </div>
+
+    <!-- Performance Heatmap -->
+    <div class="performance-heatmap">
+      <h3>Performance Heatmap</h3>
+      <!-- Visual: Color-coded grid showing all 12 categories -->
+      <div class="heatmap-grid">
+        <div class="heatmap-item strength" data-score="85">
+          <span class="item-label">IT Infrastructure</span>
+          <span class="item-score">85</span>
+        </div>
+        <div class="heatmap-item strength" data-score="80">
+          <span class="item-label">Technology</span>
+          <span class="item-score">80</span>
+        </div>
+        <div class="heatmap-item strength" data-score="77">
+          <span class="item-label">Operations</span>
+          <span class="item-score">77</span>
+        </div>
+        <div class="heatmap-item strength" data-score="77">
+          <span class="item-label">Compliance</span>
+          <span class="item-score">77</span>
+        </div>
+        <div class="heatmap-item opportunity" data-score="69">
+          <span class="item-label">Risk Mgmt</span>
+          <span class="item-score">69</span>
+        </div>
+        <div class="heatmap-item opportunity" data-score="67">
+          <span class="item-label">Sales</span>
+          <span class="item-score">67</span>
+        </div>
+        <div class="heatmap-item opportunity" data-score="62">
+          <span class="item-label">Financials</span>
+          <span class="item-score">62</span>
+        </div>
+        <div class="heatmap-item opportunity" data-score="59">
+          <span class="item-label">Strategy</span>
+          <span class="item-score">59</span>
+        </div>
+        <div class="heatmap-item weakness" data-score="53">
+          <span class="item-label">HR</span>
+          <span class="item-score">53</span>
+        </div>
+        <div class="heatmap-item weakness" data-score="52">
+          <span class="item-label">Marketing</span>
+          <span class="item-score">52</span>
+        </div>
+        <div class="heatmap-item weakness" data-score="49">
+          <span class="item-label">Customer</span>
+          <span class="item-score">49</span>
+        </div>
+        <div class="heatmap-item weakness" data-score="44">
+          <span class="item-label">Leadership</span>
+          <span class="item-score">44</span>
+        </div>
+      </div>
+      <div class="heatmap-legend">
+        <div class="legend-item strength">
+          <div class="legend-color"></div>
+          <span>Strengths (75-100)</span>
+        </div>
+        <div class="legend-item opportunity">
+          <div class="legend-color"></div>
+          <span>Opportunities (60-74)</span>
+        </div>
+        <div class="legend-item weakness">
+          <div class="legend-color"></div>
+          <span>Priorities (Below 60)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pattern-insight">
+      <h3>Key Patterns</h3>
+      <div class="pattern-grid">
+        <div class="pattern-item strength">
+          <h4>💪 Technology Leadership</h4>
+          <p>IT Infrastructure (85) + Technology (80) + Operations (77) create world-class delivery platform that differentiates from competitors and supports enterprise client requirements.</p>
+        </div>
+        <div class="pattern-item weakness">
+          <h4>⚠️ Go-to-Market Constraints</h4>
+          <p>Leadership (44) + Customer (49) + Marketing (52) create systematic under-performance in growth functions, limiting market share expansion and customer value capture.</p>
+        </div>
+        <div class="pattern-item opportunity">
+          <h4>🎯 Hidden Leverage</h4>
+          <p>Financials (62) + Sales (67) + Strategy (59) represent "adequate but improvable" middle band where focused improvements deliver 2-3x ROI through margin expansion and sales effectiveness.</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#comprehensive-dashboard" class="comp-ref detailed">📄 For complete category analysis, see Comprehensive Report: Dashboard Summary, pages 1-15</a>
+  </section>
+
+  <!-- Industry Benchmarks -->
+  <section id="benchmarks" class="section">
+    <div class="section-header">
+      <h2>📈 Industry Benchmarks & Competitive Position</h2>
+      <p class="section-subtitle">How EWM Global compares to B2B fintech and financial services technology peers</p>
+    </div>
+
+    <div class="benchmark-dashboard">
+      <h3>Key Performance vs. Industry Standards</h3>
+      <!-- Visual: Horizontal bar charts showing EWM vs. benchmarks -->
+      <div class="benchmark-chart">
+        <div class="benchmark-item above">
+          <div class="benchmark-label">Customer Retention (98%)</div>
+          <div class="benchmark-bar">
+            <div class="bar ewm" style="width: 98%;">98%</div>
+            <div class="bar industry" style="width: 87%;">87% Industry</div>
+          </div>
+          <div class="benchmark-assessment strength">World-Class (Top 5%)</div>
+        </div>
+        
+        <div class="benchmark-item above">
+          <div class="benchmark-label">Technology Investment (10.4%)</div>
+          <div class="benchmark-bar">
+            <div class="bar ewm" style="width: 85%;">10.4%</div>
+            <div class="bar industry" style="width: 70%;">8% Industry</div>
+          </div>
+          <div class="benchmark-assessment strength">Above Average (Top 30%)</div>
+        </div>
+
+        <div class="benchmark-item at">
+          <div class="benchmark-label">Revenue per Employee ($282K)</div>
+          <div class="benchmark-bar">
+            <div class="bar ewm" style="width: 60%;">$282K</div>
+            <div class="bar industry" style="width: 65%;">$320K Industry</div>
+          </div>
+          <div class="benchmark-assessment opportunity">Slightly Below Median</div>
+        </div>
+
+        <div class="benchmark-item below">
+          <div class="benchmark-label">Gross Margin (32%)</div>
+          <div class="benchmark-bar">
+            <div class="bar ewm" style="width: 32%;">32%</div>
+            <div class="bar industry" style="width: 60%;">60% Industry</div>
+          </div>
+          <div class="benchmark-assessment weakness">Bottom Quartile</div>
+        </div>
+
+        <div class="benchmark-item below">
+          <div class="benchmark-label">Marketing Investment (0.75%)</div>
+          <div class="benchmark-bar">
+            <div class="bar ewm" style="width: 10%;">0.75%</div>
+            <div class="bar industry" style="width: 65%;">6.5% Industry</div>
+          </div>
+          <div class="benchmark-assessment weakness">Bottom 10%</div>
+        </div>
+
+        <div class="benchmark-item below">
+          <div class="benchmark-label">NPS Score (4)</div>
+          <div class="benchmark-bar">
+            <div class="bar ewm" style="width: 15%;">4</div>
+            <div class="bar industry" style="width: 70%;">35 Industry</div>
+          </div>
+          <div class="benchmark-assessment weakness">Bottom Quartile</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="peer-comparison">
+      <h3>Peer Group Positioning</h3>
+      <div class="peer-analysis">
+        <div class="peer-category">
+          <h4>Technology Excellence Cluster</h4>
+          <p><strong>Position:</strong> Top 20-25% performance</p>
+          <p>Your IT Infrastructure (85) and Technology Innovation (80) rank with the best mid-market fintech providers. This positions you to serve enterprise clients and compete against Computershare's scale with superior agility and innovation.</p>
+        </div>
+        <div class="peer-category">
+          <h4>Go-to-Market Efficiency Cluster</h4>
+          <p><strong>Position:</strong> Bottom 10-20% performance</p>
+          <p>Marketing investment (0.75%) ranks in bottom 10-15% of growth-stage fintech, while Sales cycle (270 days) and Customer Experience (NPS 4) place you in bottom 20-25%. This explains why 10% market share hasn't expanded despite 24-year presence.</p>
+        </div>
+        <div class="peer-category">
+          <h4>Financial Health Cluster</h4>
+          <p><strong>Position:</strong> Mixed performance</p>
+          <p>Strong revenue growth (15%) and zero debt provide stability, but 32% gross margin places you well below even bottom quartile (40-45%). This margin gap limits strategic investment capacity vs. better-positioned competitors.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="competitive-context">
+      <h3>vs. Direct Competitors</h3>
+      <div class="competitor-comparison">
+        <div class="competitor">
+          <h4>vs. Computershare (Market Leader)</h4>
+          <p><strong>Your Advantages:</strong> Superior customer retention (98% vs. ~85-90%), specialized expertise, agility</p>
+          <p><strong>Their Advantages:</strong> Scale, brand recognition, technology investment capacity, global reach</p>
+          <p><strong>Competitive Strategy:</strong> Leverage specialization and service quality while building technology capabilities to match their infrastructure advantages</p>
+        </div>
+        <div class="competitor">
+          <h4>vs. GPx/HRSoft (Mid-Market Players)</h4>
+          <p><strong>Your Advantages:</strong> 24-year track record, proven stability, deeper compliance expertise</p>
+          <p><strong>Their Advantages:</strong> Likely superior marketing investment, modern technology stacks, faster sales cycles</p>
+          <p><strong>Competitive Strategy:</strong> Emphasize proven expertise and reliability while closing technology and marketing gaps</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#comprehensive-benchmarks" class="comp-ref detailed">📄 For complete benchmarking analysis, see Comprehensive Report: Benchmarks Appendix, pages 150-172</a>
+  </section>
+
+  <!-- Top Risks & Opportunities -->
+  <section id="risks-opportunities" class="section">
+    <div class="section-header">
+      <h2>⚠️ Critical Risks & Growth Opportunities</h2>
+      <p class="section-subtitle">Strategic priorities requiring immediate executive attention</p>
+    </div>
+
+    <div class="risks-grid">
+      <h3>🚨 Top 5 Critical Risks</h3>
+      
+      <div class="risk-card critical">
+        <div class="risk-header">
+          <h4>Financial Resilience Crisis</h4>
+          <div class="risk-rating">
+            <span class="likelihood high">High</span>
+            <span class="impact critical">Critical</span>
+          </div>
+        </div>
+        <div class="risk-content">
+          <p><strong>Exposure:</strong> 4-6 month cash runway with 40% failure probability during economic shocks vs. <10% for resilient competitors</p>
+          <p><strong>Trigger:</strong> Single major client loss, unexpected expense, or market downturn could create cash crisis within 120-180 days</p>
+          <p><strong>Mitigation:</strong> Strengthen to 9-12 month runway through $2-4M credit facility + working capital optimization</p>
+          <div class="risk-timeline">Timeline: 90 days | Investment: $10-15K + credit terms</div>
+        </div>
+      </div>
+
+      <div class="risk-card high">
+        <div class="risk-header">
+          <h4>Customer Intelligence Void</h4>
+          <div class="risk-rating">
+            <span class="likelihood high">High</span>
+            <span class="impact high">High</span>
+          </div>
+        </div>
+        <div class="risk-content">
+          <p><strong>Exposure:</strong> No feedback system with NPS of 4 creates $6-10M blind spot—67% of churn is preventable but invisible without early warning</p>
+          <p><strong>Trigger:</strong> Customer dissatisfaction compounds silently until contract non-renewals surprise leadership</p>
+          <p><strong>Mitigation:</strong> Deploy NPS + systematic feedback collection within 30 days</p>
+          <div class="risk-timeline">Timeline: 30 days | Investment: $200-500/month</div>
+        </div>
+      </div>
+
+      <div class="risk-card high">
+        <div class="risk-header">
+          <h4>Marketing Under-Funding Growth Ceiling</h4>
+          <div class="risk-rating">
+            <span class="likelihood certain">Certain</span>
+            <span class="impact high">High</span>
+          </div>
+        </div>
+        <div class="risk-content">
+          <p><strong>Exposure:</strong> 0.75% marketing investment vs. 5-8% required mathematically prevents 20% growth achievement—current funding caps growth at 8-12%</p>
+          <p><strong>Trigger:</strong> Continued under-investment means missing growth targets becomes inevitable, not just possible</p>
+          <p><strong>Mitigation:</strong> Phase marketing investment to 4-5% over 12 months with systematic ROI tracking</p>
+          <div class="risk-timeline">Timeline: 90 days start | Investment: +$780K annually</div>
+        </div>
+      </div>
+
+      <div class="risk-card medium">
+        <div class="risk-header">
+          <h4>Culture Deterioration Impact</h4>
+          <div class="risk-rating">
+            <span class="likelihood medium">Medium</span>
+            <span class="impact high">High</span>
+          </div>
+        </div>
+        <div class="risk-content">
+          <p><strong>Exposure:</strong> Culture weakness (2/5) drives 19.9% turnover, costing $1.2-1.7M annually while degrading customer service and operational efficiency</p>
+          <p><strong>Trigger:</strong> Key employee departures accelerate if culture continues eroding, creating knowledge loss and client relationship risks</p>
+          <p><strong>Mitigation:</strong> Culture revitalization program with values co-creation and monthly engagement tracking</p>
+          <div class="risk-timeline">Timeline: 90 days | Investment: $15-30K</div>
+        </div>
+      </div>
+
+      <div class="risk-card medium">
+        <div class="risk-header">
+          <h4>Compliance Under-Investment Exposure</h4>
+          <div class="risk-rating">
+            <span class="likelihood medium">Medium</span>
+            <span class="impact high">High</span>
+          </div>
+        </div>
+        <div class="risk-content">
+          <p><strong>Exposure:</strong> 1.17% compliance investment vs. 4-8% industry standard creates regulatory gaps discoverable during client audits or examinations</p>
+          <p><strong>Trigger:</strong> SOC 2 audit or regulatory examination could reveal $50-250K in violation liabilities</p>
+          <p><strong>Mitigation:</strong> Increase compliance investment to 3.5-4.5% with quarterly monitoring implementation</p>
+          <div class="risk-timeline">Timeline: 90 days | Investment: +$560-680K annually</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="opportunities-grid">
+      <h3>💎 Top 5 Growth Opportunities</h3>
+
+      <div class="opportunity-card high">
+        <div class="opportunity-header">
+          <h4>Gross Margin Expansion (32% → 50%)</h4>
+          <div class="opportunity-potential">$2.4-4.3M Annual Impact</div>
+        </div>
+        <div class="opportunity-content">
+          <p><strong>Opportunity:</strong> Bridge margin gap to fintech standards through pricing optimization + delivery automation + product mix</p>
+          <p><strong>Approach:</strong> Three-workstream program: 5-8% price increases for renewals, offshore/nearshore delivery mix, expand higher-margin share plan administration from 1% to 5-8% of revenue</p>
+          <div class="opportunity-stats">
+            <div class="stat-item">
+              <span class="stat-value">18 points</span>
+              <span class="stat-label">Margin improvement potential</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">6-12 months</span>
+              <span class="stat-label">Implementation timeline</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">40-170x</span>
+              <span class="stat-label">ROI range</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="opportunity-card high">
+        <div class="opportunity-header">
+          <h4>Sales Cycle Compression + Win Rate Optimization</h4>
+          <div class="opportunity-potential">$1-1.5M Annual Impact</div>
+        </div>
+        <div class="opportunity-content">
+          <p><strong>Opportunity:</strong> Reduce 270-day cycle to 135-180 days and improve 10% close rate to 20-30% through MEDDIC qualification and process optimization</p>
+          <p><strong>Approach:</strong> Deploy systematic qualification methodology + buyer enablement tools + sales process mapping to eliminate delays and improve conversion</p>
+          <div class="opportunity-stats">
+            <div class="stat-item">
+              <span class="stat-value">4x</span>
+              <span class="stat-label">Sales capacity improvement</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">90 days</span>
+              <span class="stat-label">Implementation start</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">30-100x</span>
+              <span class="stat-label">ROI range</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="opportunity-card medium">
+        <div class="opportunity-header">
+          <h4>Strategic Account Expansion</h4>
+          <div class="opportunity-potential">$1.2-1.8M Annual Impact</div>
+        </div>
+        <div class="opportunity-content">
+          <p><strong>Opportunity:</strong> Cross-sell additional modules to 98% retained customer base through systematic account planning and quarterly business reviews</p>
+          <p><strong>Approach:</strong> Map whitespace across top 20 accounts (69% deferred cash, 30% carry, 1% share plans), implement QBR cadence, develop land-and-expand pricing</p>
+          <div class="opportunity-stats">
+            <div class="stat-item">
+              <span class="stat-value">40%</span>
+              <span class="stat-label">Faster close vs. new customers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">60 days</span>
+              <span class="stat-label">Implementation timeline</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Infinite</span>
+              <span class="stat-label">ROI (minimal investment)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="opportunity-card medium">
+        <div class="opportunity-header">
+          <h4>Automation Excellence Initiative</h4>
+          <div class="opportunity-potential">$300-500K Annual Impact</div>
+        </div>
+        <div class="opportunity-content">
+          <p><strong>Opportunity:</strong> Improve automation from 3/5 to 4+/5 achieving 20-30% operational efficiency gains and scalability for $30M+ revenue without proportional hiring</p>
+          <p><strong>Approach:</strong> Quick wins program (5-8 processes) + comprehensive automation roadmap targeting manual processes consuming 35-45% of employee capacity</p>
+          <div class="opportunity-stats">
+            <div class="stat-item">
+              <span class="stat-value">25%</span>
+              <span class="stat-label">Efficiency improvement</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">90 days</span>
+              <span class="stat-label">Quick wins start</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">12-18 mo</span>
+              <span class="stat-label">Payback period</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="opportunity-card medium">
+        <div class="opportunity-header">
+          <h4>SOC 2 Enterprise Market Unlock</h4>
+          <div class="opportunity-potential">$2-4M Market Access</div>
+        </div>
+        <div class="opportunity-content">
+          <p><strong>Opportunity:</strong> Achieve SOC 2 Type II certification to unlock enterprise segment currently blocked by security requirements</p>
+          <p><strong>Approach:</strong> Enhance cybersecurity (4/5 → 5/5) + quarterly compliance monitoring + SOC 2 audit process over 6-9 months</p>
+          <div class="opportunity-stats">
+            <div class="stat-item">
+              <span class="stat-value">60-70%</span>
+              <span class="stat-label">Enterprise RFPs require SOC 2</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">6-9 months</span>
+              <span class="stat-label">Certification timeline</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">$25-45K</span>
+              <span class="stat-label">Total investment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="risk-opportunity-matrix">
+      <h3>Priority Matrix</h3>
+      <!-- Visual: 2x2 matrix plotting likelihood vs. impact -->
+      <div class="matrix-visual">
+        <div class="matrix-quadrant high-high">
+          <h4>High Impact, High Probability</h4>
+          <ul>
+            <li>Financial Resilience Crisis</li>
+            <li>Customer Intelligence Void</li>
+            <li>Gross Margin Expansion</li>
+          </ul>
+        </div>
+        <div class="matrix-quadrant high-med">
+          <h4>High Impact, Medium Probability</h4>
+          <ul>
+            <li>Culture Deterioration</li>
+            <li>Sales Cycle Compression</li>
+          </ul>
+        </div>
+        <div class="matrix-quadrant med-high">
+          <h4>Medium Impact, High Probability</h4>
+          <ul>
+            <li>Marketing Growth Ceiling</li>
+            <li>Compliance Exposure</li>
+          </ul>
+        </div>
+        <div class="matrix-quadrant med-med">
+          <h4>Medium Impact, Medium Probability</h4>
+          <ul>
+            <li>Automation Efficiency</li>
+            <li>SOC 2 Enterprise Access</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <a href="#comprehensive-risks" class="comp-ref detailed">📄 For complete risk analysis, see Comprehensive Report: Risk Management, pages 168-172</a>
+  </section>
+
+  <!-- Action Plan -->
+  <section id="action-plan" class="section">
+    <div class="section-header">
+      <h2>🚀 90-Day Action Plan</h2>
+      <p class="section-subtitle">Your roadmap to unlocking $5-8M in annual value creation</p>
+    </div>
+
+    <div class="action-timeline">
+      <div class="timeline-phase">
+        <h3>Days 1-30: Foundation</h3>
+        <div class="phase-actions">
+          <div class="action-item critical">
+            <h4>🔴 Establish Advisory Board</h4>
+            <p>Recruit 2-3 strategic advisors (fintech expert, financial services executive, scaling specialist) for quarterly strategic guidance</p>
+            <div class="action-details">
+              <span class="owner">Owner: CEO</span>
+              <span class="investment">$0-5K/quarter</span>
+              <span class="impact">2.6x goal achievement improvement</span>
+            </div>
+          </div>
+          
+          <div class="action-item critical">
+            <h4>🔴 Deploy Customer Feedback System</h4>
+            <p>Implement NPS surveys + post-interaction feedback using Delighted or similar platform</p>
+            <div class="action-details">
+              <span class="owner">Owner: Head of Customer Success</span>
+              <span class="investment">$200-500/month</span>
+              <span class="impact">$250-400K churn prevention</span>
+            </div>
+          </div>
+
+          <div class="action-item critical">
+            <h4>🔴 Implement Actual P&L Tracking</h4>
+            <p>Replace estimated profits with actual monthly P&L by service line and cash flow reconciliation</p>
+            <div class="action-details">
+              <span class="owner">Owner: CFO</span>
+              <span class="investment">$5-10K setup</span>
+              <span class="impact">$1.5-3M risk mitigation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-phase">
+        <h3>Days 31-60: Infrastructure</h3>
+        <div class="phase-actions">
+          <div class="action-item high">
+            <h4>🟡 Launch Culture Revitalization</h4>
+            <p>Employee focus groups + values co-creation + manager training to improve culture from 2/5 to 3.5/5</p>
+            <div class="action-details">
+              <span class="owner">Owner: HR Director</span>
+              <span class="investment">$15-25K</span>
+              <span class="impact">$250-400K turnover reduction</span>
+            </div>
+          </div>
+
+          <div class="action-item high">
+            <h4>🟡 Secure Financial Resilience</h4>
+            <p>Establish $2-4M credit facility + optimize working capital to extend runway to 12-18 months</p>
+            <div class="action-details">
+              <span class="owner">Owner: CFO</span>
+              <span class="investment">$10-15K fees</span>
+              <span class="impact">$3.7-6.2M liquidity cushion</span>
+            </div>
+          </div>
+
+          <div class="action-item medium">
+            <h4>🟢 Strategic Barrier Analysis</h4>
+            <p>Pre-Mortem workshop to identify real barriers to 20% growth + RACI decision framework implementation</p>
+            <div class="action-details">
+              <span class="owner">Owner: CEO with Executive Team</span>
+              <span class="investment">$0-2K</span>
+              <span class="impact">60% → 30% execution failure risk</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-phase">
+        <h3>Days 61-90: Optimization</h3>
+        <div class="phase-actions">
+          <div class="action-item high">
+            <h4>🟡 Automation Quick-Wins Program</h4>
+            <p>Automate 5-8 high-frequency manual processes targeting 15-25 hours/week capacity recovery</p>
+            <div class="action-details">
+              <span class="owner">Owner: CTO/Operations</span>
+              <span class="investment">$200-800/month</span>
+              <span class="impact">$35-75K annual value</span>
+            </div>
+          </div>
+
+          <div class="action-item high">
+            <h4>🟡 Reduce Response Time to <4 Hours</h4>
+            <p>Deploy helpdesk system with SLA management to meet B2B fintech standard (from current 24 hours)</p>
+            <div class="action-details">
+              <span class="owner">Owner: Head of Customer Service</span>
+              <span class="investment">$50-200/month</span>
+              <span class="impact">10-15% satisfaction improvement</span>
+            </div>
+          </div>
+
+          <div class="action-item medium">
+            <h4>🟢 Compliance Monitoring System</h4>
+            <p>Implement quarterly self-audit program to close monitoring gap (3/5) and achieve 100% training completion</p>
+            <div class="action-details">
+              <span class="owner">Owner: Chief Compliance Officer</span>
+              <span class="investment">$15-35K</span>
+              <span class="impact">80% violation risk reduction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="success-metrics-board">
+      <h3>90-Day Success Metrics</h3>
+      <div class="metrics-dashboard">
+        <div class="metric-card">
+          <div class="metric-title">Financial Stability</div>
+          <div class="metric-target">12-18 month cash runway</div>
+          <div class="metric-current">vs. current 2-3 months</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-title">Customer Intelligence</div>
+          <div class="metric-target">NPS baseline + feedback flowing</div>
+          <div class="metric-current">vs. current blind operation</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-title">Strategic Governance</div>
+          <div class="metric-target">Advisory board active</div>
+          <div class="metric-current">vs. current isolation</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-title">Operational Efficiency</div>
+          <div class="metric-target">15-25 hours/week saved</div>
+          <div class="metric-current">vs. current manual processes</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="resource-requirements">
+      <h3>Resource Requirements</h3>
+      <div class="requirements-grid">
+        <div class="requirement-item">
+          <h4>💰 Total 90-Day Investment</h4>
+          <p><strong>$50-150K</strong> across all initiatives</p>
+          <p class="requirement-note">Self-funded from working capital optimization and efficiency gains</p>
+        </div>
+        <div class="requirement-item">
+          <h4>⏰ Leadership Time Commitment</h4>
+          <p><strong>5-8 hours/week</strong> CEO + 3-5 hours/week each functional head</p>
+          <p class="requirement-note">Front-loaded in first 30 days for foundation building</p>
+        </div>
+        <div class="requirement-item">
+          <h4>🎯 Success Prerequisites</h4>
+          <p><strong>Executive sponsorship + protected budget</strong> for 12-month transformation</p>
+          <p class="requirement-note">Board approval for $1.3-2.5M strategic investment program</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="next-steps">
+      <h3>🎬 Getting Started This Week</h3>
+      <div class="immediate-actions">
+        <div class="action-day">
+          <h4>Day 1 (Today)</h4>
+          <ul>
+            <li>Executive team reviews this report and commits to 90-day plan</li>
+            <li>CEO begins advisory board candidate identification</li>
+          </ul>
+        </div>
+        <div class="action-day">
+          <h4>Days 2-3</h4>
+          <ul>
+            <li>CFO initiates actual P&L tracking implementation</li>
+            <li>Customer team evaluates feedback platform options</li>
+          </ul>
+        </div>
+        <div class="action-day">
+          <h4>Days 4-7</h4>
+          <ul>
+            <li>Schedule Pre-Mortem workshop for Day 15</li>
+            <li>HR begins culture revitalization planning</li>
+            <li>Launch communication to organization about strategic initiatives</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="vision-outcome">
+      <h3>🏆 12-Month Vision</h3>
+      <p class="vision-text">Execute this roadmap with discipline, and by this time next year EWM Global will operate at <strong>$28.5-30M revenue (19-25% growth)</strong> with <strong>42-50% gross margins</strong>, <strong>NPS of 30-40+</strong>, and the infrastructure to sustain <strong>20%+ growth annually</strong> while capturing <strong>15-20% market share</strong> over the next 3-5 years. You'll have transformed from solid mid-market provider to formidable market leader.</p>
+      <p class="investment-summary"><strong>Total Investment:</strong> $1.3-2.5M over 12 months | <strong>Expected Value:</strong> $7.8-13.8M | <strong>ROI:</strong> 4-6x</p>
+    </div>
+
+    <a href="#comprehensive-roadmap" class="comp-ref detailed">📄 For complete implementation roadmap, see Comprehensive Report: Action Plans, pages 30-172</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="report-footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <div class="logo-footer">
+          <span class="logo">📊</span>
+          <span class="brand-name">BizHealth.ai</span>
+        </div>
+        <p class="tagline">Stop Guessing, Start Growing</p>
+      </div>
+      <div class="footer-right">
+        <div class="disclaimer">
+          <h4>Important Notes</h4>
+          <p>This executive report provides strategic overview based on data available at assessment time. All financial projections are estimates based on industry benchmarks and should be validated through implementation. Individual results may vary based on execution quality and market conditions.</p>
+        </div>
+        <div class="support-resources">
+          <h4>Support Resources</h4>
+          <ul>
+            <li><a href="#comprehensive-report">📄 Full 172-Page Comprehensive Report</a></li>
+            <li><a href="#methodology">🔬 Assessment Methodology</a></li>
+            <li><a href="#benchmarks">📊 Industry Benchmarks Database</a></li>
+            <li><a href="#contact">📞 Implementation Support</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BizHealth.ai | Strategic Business Intelligence | Confidential & Proprietary</p>
+    </div>
+  </footer>
+</div>
+
+<style>
+/* Executive Report Styles */
+.executive-report {
+  font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  color: #212653;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  box-shadow: 0 0 20px rgba(33, 38, 83, 0.1);
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+  font-family: 'Montserrat', 'Open Sans', sans-serif;
+  font-weight: 700;
+  color: #212653;
+}
+
+h1 { font-size: 2.5rem; margin: 0; }
+h2 { font-size: 2rem; margin: 0 0 1rem 0; }
+h3 { font-size: 1.5rem; margin: 0 0 1rem 0; }
+h4 { font-size: 1.25rem; margin: 0 0 0.5rem 0; }
+
+/* Header */
+.report-header {
+  background: linear-gradient(135deg, #212653 0%, #969423 100%);
+  color: white;
+  padding: 2rem;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 3rem;
+  filter: brightness(0) invert(1);
+}
+
+.brand-info h1 {
+  color: white;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.tagline {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.report-info {
+  text-align: right;
+}
+
+.report-info h2 {
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.date, .company-profile {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+/* Table of Contents */
+.table-of-contents {
+  padding: 2rem;
+  background: #F8F9FA;
+}
+
+.table-of-contents h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #212653;
+}
+
+.toc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.toc-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border: 2px solid #E9ECEF;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #212653;
+  transition: all 0.2s;
+}
+
+.toc-item:hover {
+  border-color: #969423;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(33, 38, 83, 0.1);
+}
+
+.toc-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.toc-title {
+  font-weight: 600;
+  flex-grow: 1;
+}
+
+.toc-page {
+  font-size: 0.875rem;
+  color: #7C7C7C;
+}
+
+.comprehensive-link {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.comp-ref {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #212653;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.comp-ref:hover {
+  background: #969423;
+}
+
+.comp-ref.detailed {
+  background: #F8F9FA;
+  color: #212653;
+  border: 2px solid #212653;
+}
+
+.comp-ref.detailed:hover {
+  background: #212653;
+  color: white;
+}
+
+/* Sections */
+.section {
+  padding: 3rem 2rem;
+  border-bottom: 1px solid #E9ECEF;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-subtitle {
+  color: #7C7C7C;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+/* Overall Health Card */
+.overall-health-card {
+  background: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.health-score {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.gauge-visual {
+  flex-shrink: 0;
+}
+
+.gauge-circle {
+  width: 120px;
+  height: 120px;
+  border: 8px solid #E9ECEF;
+  border-top: 8px solid #969423;
+  border-right: 8px solid #969423;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.gauge-inner {
+  text-align: center;
+}
+
+.score-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #212653;
+}
+
+.score-total {
+  font-size: 1.5rem;
+  color: #7C7C7C;
+}
+
+.score-interpretation {
+  text-align: left;
+}
+
+.score-category {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #969423;
+}
+
+.score-description {
+  color: #7C7C7C;
+  margin: 0.5rem 0 0 0;
+}
+
+/* Key Highlights */
+.key-highlights {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  border-left: 5px solid #969423;
+}
+
+.highlight-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0 0;
+}
+
+.highlight-list li {
+  margin: 1rem 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Strengths and Risks Grid */
+.strengths-risks-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.strengths-panel, .risks-panel {
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 5px solid;
+}
+
+.strengths-panel {
+  background: linear-gradient(135deg, #D4EDDA 0%, #C3E6CB 100%);
+  border-left-color: #28A745;
+}
+
+.risks-panel {
+  background: linear-gradient(135deg, #F8D7DA 0%, #F5C6CB 100%);
+  border-left-color: #DC3545;
+}
+
+.strengths-panel h3, .risks-panel h3 {
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+.advantage-item, .risk-item {
+  margin: 1.5rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(33, 38, 83, 0.1);
+}
+
+.advantage-item:last-child, .risk-item:last-child {
+  border-bottom: none;
+}
+
+.advantage-item h4, .risk-item h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+/* Transformative Recommendations */
+.transformative-recommendations {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  border: 2px solid #212653;
+}
+
+.recommendation-card {
+  background: #F8F9FA;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  border-left: 5px solid #969423;
+}
+
+.rec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.rec-header h4 {
+  margin: 0;
+  color: #212653;
+}
+
+.rec-impact {
+  background: #969423;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+/* Category Performance Grid */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.category-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(33, 38, 83, 0.1);
+  border-top: 5px solid;
+}
+
+.category-card.strength {
+  border-top-color: #28A745;
+}
+
+.category-card.opportunity {
+  border-top-color: #FFC107;
+}
+
+.category-card.weakness {
+  border-top-color: #DC3545;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.category-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.score-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: white;
+}
+
+.score-green { background: #28A745; }
+.score-orange { background: #FFC107; color: #212653; }
+.score-red { background: #DC3545; }
+
+.category-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.metric-item {
+  text-align: center;
+}
+
+.metric-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #7C7C7C;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.metric-value {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #212653;
+}
+
+.category-insights {
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+.category-insights p {
+  margin: 0.5rem 0;
+}
+
+.category-benchmark {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid #E9ECEF;
+}
+
+.benchmark-comparison {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.benchmark-label {
+  font-size: 0.875rem;
+  color: #7C7C7C;
+}
+
+.benchmark-value {
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.benchmark-value.above { background: #D4EDDA; color: #155724; }
+.benchmark-value.at { background: #FFF3CD; color: #856404; }
+.benchmark-value.below { background: #F8D7DA; color: #721C24; }
+
+/* Performance Heatmap */
+.performance-heatmap {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 2rem 0;
+  border: 2px solid #E9ECEF;
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.heatmap-item {
+  background: white;
+  border-radius: 6px;
+  padding: 1rem;
+  text-align: center;
+  border: 2px solid;
+  transition: transform 0.2s;
+}
+
+.heatmap-item:hover {
+  transform: scale(1.05);
+}
+
+.heatmap-item.strength { border-color: #28A745; background: #D4EDDA; }
+.heatmap-item.opportunity { border-color: #FFC107; background: #FFF3CD; }
+.heatmap-item.weakness { border-color: #DC3545; background: #F8D7DA; }
+
+.item-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #212653;
+}
+
+.item-score {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #212653;
+}
+
+.heatmap-legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
+
+.legend-item.strength .legend-color { background: #28A745; }
+.legend-item.opportunity .legend-color { background: #FFC107; }
+.legend-item.weakness .legend-color { background: #DC3545; }
+
+/* Pattern Insights */
+.pattern-insight {
+  margin: 2rem 0;
+}
+
+.pattern-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0;
+}
+
+.pattern-item {
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 5px solid;
+}
+
+.pattern-item.strength {
+  background: #D4EDDA;
+  border-left-color: #28A745;
+}
+
+.pattern-item.opportunity {
+  background: #FFF3CD;
+  border-left-color: #FFC107;
+}
+
+.pattern-item.weakness {
+  background: #F8D7DA;
+  border-left-color: #DC3545;
+}
+
+.pattern-item h4 {
+  margin: 0 0 0.5rem 0;
+}
+
+/* Benchmark Dashboard */
+.benchmark-dashboard {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.benchmark-chart {
+  margin: 1rem 0;
+}
+
+.benchmark-item {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.benchmark-item.above { background: #D4EDDA; }
+.benchmark-item.at { background: #FFF3CD; }
+.benchmark-item.below { background: #F8D7DA; }
+
+.benchmark-label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #212653;
+}
+
+.benchmark-bar {
+  position: relative;
+  height: 30px;
+  background: #E9ECEF;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0.5rem 0;
+}
+
+.bar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 0.75rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: width 0.3s;
+}
+
+.bar.ewm {
+  background: #212653;
+  color: white;
+  z-index: 2;
+}
+
+.bar.industry {
+  background: rgba(150, 148, 35, 0.3);
+  color: #212653;
+  border: 2px dashed #969423;
+  z-index: 1;
+}
+
+.benchmark-assessment {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.benchmark-assessment.strength { color: #155724; }
+.benchmark-assessment.opportunity { color: #856404; }
+.benchmark-assessment.weakness { color: #721C24; }
+
+/* Risks and Opportunities */
+.risks-grid, .opportunities-grid {
+  margin: 2rem 0;
+}
+
+.risk-card, .opportunity-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 2px 4px rgba(33, 38, 83, 0.1);
+  border-left: 5px solid;
+}
+
+.risk-card.critical { border-left-color: #DC3545; }
+.risk-card.high { border-left-color: #FD7E14; }
+.risk-card.medium { border-left-color: #FFC107; }
+
+.opportunity-card.high { border-left-color: #28A745; }
+.opportunity-card.medium { border-left-color: #17A2B8; }
+
+.risk-header, .opportunity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.risk-rating {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.likelihood, .impact {
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.likelihood.high, .impact.critical { background: #DC3545; color: white; }
+.likelihood.medium, .impact.high { background: #FFC107; color: #212653; }
+.likelihood.certain { background: #6F42C1; color: white; }
+
+.opportunity-potential {
+  background: #28A745;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.risk-timeline {
+  background: #F8F9FA;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #212653;
+}
+
+.opportunity-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.stat-item {
+  text-align: center;
+  background: #F8F9FA;
+  padding: 0.75rem;
+  border-radius: 4px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #212653;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #7C7C7C;
+  margin-top: 0.25rem;
+}
+
+/* Priority Matrix */
+.risk-opportunity-matrix {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.matrix-visual {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.matrix-quadrant {
+  padding: 1rem;
+  border-radius: 6px;
+  border: 2px solid;
+}
+
+.matrix-quadrant.high-high {
+  background: #F8D7DA;
+  border-color: #DC3545;
+}
+
+.matrix-quadrant.high-med {
+  background: #FCE4EC;
+  border-color: #FD7E14;
+}
+
+.matrix-quadrant.med-high {
+  background: #FFF3CD;
+  border-color: #FFC107;
+}
+
+.matrix-quadrant.med-med {
+  background: #D1ECF1;
+  border-color: #17A2B8;
+}
+
+.matrix-quadrant h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+
+.matrix-quadrant ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.matrix-quadrant li {
+  padding: 0.25rem 0;
+  font-size: 0.875rem;
+}
+
+/* Action Timeline */
+.action-timeline {
+  margin: 2rem 0;
+}
+
+.timeline-phase {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+  border: 2px solid #E9ECEF;
+  position: relative;
+}
+
+.timeline-phase h3 {
+  color: #212653;
+  margin: 0 0 1.5rem 0;
+  font-size: 1.3rem;
+}
+
+.phase-actions {
+  display: grid;
+  gap: 1rem;
+}
+
+.action-item {
+  background: #F8F9FA;
+  border-radius: 6px;
+  padding: 1rem;
+  border-left: 4px solid;
+}
+
+.action-item.critical { border-left-color: #DC3545; }
+.action-item.high { border-left-color: #FFC107; }
+.action-item.medium { border-left-color: #17A2B8; }
+
+.action-item h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+
+.action-details {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.action-details span {
+  background: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #212653;
+  border: 1px solid #E9ECEF;
+}
+
+/* Summary Boxes */
+.ninety-day-summary, .six-month-summary, .twelve-month-summary {
+  background: linear-gradient(135deg, #212653 0%, #969423 100%);
+  color: white;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 3rem 0;
+}
+
+.summary-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.metric-box {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.metric-box .metric-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+  display: block;
+}
+
+.metric-box .metric-label {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 0.25rem;
+}
+
+.key-deliverables {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.key-deliverables h4 {
+  color: white;
+  margin: 0 0 1rem 0;
+}
+
+.key-deliverables ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.key-deliverables li {
+  margin: 0.5rem 0;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Footer */
+.report-footer {
+  background: #212653;
+  color: white;
+  padding: 2rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.logo-footer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.logo-footer .logo {
+  font-size: 2rem;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.disclaimer, .support-resources {
+  margin-bottom: 1rem;
+}
+
+.disclaimer h4, .support-resources h4 {
+  color: white;
+  font-size: 1rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.disclaimer p, .support-resources ul, .support-resources li {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0.5rem 0;
+}
+
+.support-resources ul {
+  list-style: none;
+  padding: 0;
+}
+
+.support-resources a {
+  color: #969423;
+  text-decoration: none;
+}
+
+.support-resources a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .executive-report {
+    margin: 0 1rem;
+  }
+  
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .report-info {
+    text-align: center;
+  }
+  
+  .strengths-risks-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .toc-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .matrix-visual {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+/* Print Optimization */
+@media print {
+  .executive-report {
+    box-shadow: none;
+    max-width: none;
+  }
+  
+  .section {
+    page-break-inside: avoid;
+  }
+  
+  .category-card, .risk-card, .opportunity-card {
+    page-break-inside: avoid;
+  }
+}
+
+/* Utility Classes */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.strength { color: #155724; }
+.opportunity { color: #856404; }
+.weakness { color: #721C24; }
+
+.moderate { color: #969423; }
+
+.section-divider {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #212653 0%, #969423 50%, #212653 100%);
+  margin: 2rem 0;
+}
+</style>
+
+</body>
+</html>
